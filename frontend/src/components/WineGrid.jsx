@@ -1,3 +1,4 @@
+import { Lightbulb, SearchX } from 'lucide-react';
 import WineCard from './WineCard';
 import { useInView } from '../hooks/useInView';
 
@@ -45,13 +46,13 @@ function WineGrid({ wines, loading, onWineClick }) {
     return (
       <div className="flex justify-center items-center py-20">
         <div className="text-center space-y-6 max-w-md bg-th-surface rounded-2xl p-10 animate-scale-in border border-th-border">
-          <div className="text-7xl">🤷‍♂️</div>
+          <SearchX className="w-16 h-16 mx-auto text-th-text-dim" aria-hidden="true" />
           <h3 className="text-2xl font-bold text-th-text">Geen wijnen gevonden</h3>
           <p className="text-th-text-dim leading-relaxed">
             Er zijn geen wijnen gevonden met deze filters. Probeer een andere combinatie of kom later terug voor nieuwe aanbevelingen!
           </p>
           <div className="pt-4">
-            <p className="text-sm text-th-accent font-semibold">💡 Tip: Probeer alle filters te resetten</p>
+            <p className="flex items-center justify-center gap-2 text-sm text-th-accent font-semibold"><Lightbulb className="w-4 h-4 shrink-0" aria-hidden="true" /> Tip: Probeer alle filters te resetten</p>
           </div>
         </div>
       </div>

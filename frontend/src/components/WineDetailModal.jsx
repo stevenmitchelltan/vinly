@@ -1,8 +1,10 @@
+import { ArrowRight, Heart, X } from 'lucide-react';
 import { useEffect, useRef, useState, useCallback } from 'react';
 import { createPortal } from 'react-dom';
 import ImageCarousel from './ImageCarousel';
 import { wineTypes, formatDate } from '../utils/wine';
 import WineReview from './WineReview';
+import ShareButton from './ShareButton';
 import { useFavorites } from '../context/FavoritesContext';
 import { SupermarketIcon } from './icons/SupermarketIcons';
 
@@ -126,14 +128,10 @@ function WineDetailModal({ wine, onClose }) {
 
   // Shared heart SVGs
   const heartFilled = (cls) => (
-    <svg className={cls} viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-      <path d="M11.645 20.91l-.007-.003-.022-.012a15.247 15.247 0 01-.383-.218 25.18 25.18 0 01-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0112 5.052 5.5 5.5 0 0116.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 01-4.244 3.17 15.247 15.247 0 01-.383.219l-.022.012-.007.004-.003.001a.752.752 0 01-.704 0l-.003-.001z" />
-    </svg>
+    <Heart className={cls} fill="currentColor" aria-hidden="true" />
   );
   const heartOutline = (cls) => (
-    <svg className={cls} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-      <path strokeLinecap="round" strokeLinejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
-    </svg>
+    <Heart className={cls} aria-hidden="true" />
   );
 
   return createPortal(
@@ -152,9 +150,7 @@ function WineDetailModal({ wine, onClose }) {
           onClick={onClose}
           aria-label="Sluiten"
         >
-          <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-            <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
-          </svg>
+          <X className="w-5 h-5" aria-hidden="true" />
         </button>
 
         {/* Favorite button on image */}
@@ -165,7 +161,7 @@ function WineDetailModal({ wine, onClose }) {
           aria-label={favorited ? 'Verwijder uit favorieten' : 'Voeg toe aan favorieten'}
         >
           {favorited
-            ? heartFilled('w-5 h-5 text-burgundy-700 fill-burgundy-700')
+            ? heartFilled('w-5 h-5 text-th-accent fill-current')
             : heartOutline('w-5 h-5 text-white/80')
           }
         </button>
@@ -202,7 +198,10 @@ function WineDetailModal({ wine, onClose }) {
             className={`px-5 pb-10 space-y-3 ${sheetExpanded ? 'overflow-y-auto' : 'overflow-hidden'}`}
             style={{ height: 'calc(100% - 2.75rem)' }}
           >
-            {metadata}
+            <div className="flex items-center gap-3">
+              {metadata}
+              <ShareButton wine={wine} className="-mr-2" />
+            </div>
 
             {/* Wine name */}
             <h2 className="font-fraunces text-xl font-semibold text-th-text leading-snug">
@@ -222,7 +221,7 @@ function WineDetailModal({ wine, onClose }) {
               <p className="text-xs text-th-text-dim">Gevonden op {formatDate(wine.date_found)}</p>
               {postUrl && (
                 <a href={postUrl} target="_blank" rel="noopener noreferrer" className="shrink-0 text-xs text-th-accent hover:underline underline-offset-2 font-medium rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-th-accent">
-                  Originele post <span aria-hidden="true">&rarr;</span>
+                  Originele post <ArrowRight className="inline-block w-4 h-4" aria-hidden="true" />
                 </a>
               )}
             </div>
@@ -254,7 +253,7 @@ function WineDetailModal({ wine, onClose }) {
                   className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-medium transition-all active:scale-110 border border-th-border-sub hover:bg-th-elevated/60 flex-shrink-0"
                 >
                   {favorited
-                    ? heartFilled('w-5 h-5 text-burgundy-700 fill-burgundy-700')
+                    ? heartFilled('w-5 h-5 text-th-accent fill-current')
                     : heartOutline('w-5 h-5 text-th-text-dim')
                   }
                   <span className="text-th-text-sub">{favorited ? 'Opgeslagen' : 'Bewaren'}</span>
@@ -264,13 +263,13 @@ function WineDetailModal({ wine, onClose }) {
                   className="p-2 rounded-lg hover:bg-th-elevated text-th-text-dim hover:text-th-text transition-colors flex-shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-th-accent"
                   aria-label="Sluiten"
                 >
-                  <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
-                  </svg>
+                  <X className="w-5 h-5" aria-hidden="true" />
                 </button>
               </div>
 
               <h2 className="font-fraunces text-3xl font-semibold text-th-text leading-snug">{wine.name}</h2>
+
+              <ShareButton wine={wine} label="Deel deze wijn" className="px-3 -ml-3" />
 
               <WineReview wine={wine} className="text-base" />
 
@@ -285,7 +284,7 @@ function WineDetailModal({ wine, onClose }) {
                 </div>
                 {postUrl && (
                   <a href={postUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-sm text-th-accent hover:underline underline-offset-2 font-medium rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-th-accent">
-                    Bekijk originele post <span aria-hidden="true">&rarr;</span>
+                    Bekijk originele post <ArrowRight className="inline-block w-4 h-4" aria-hidden="true" />
                   </a>
                 )}
               </div>

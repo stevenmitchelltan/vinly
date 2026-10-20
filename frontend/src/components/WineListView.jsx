@@ -1,5 +1,8 @@
+import WineTypeIcon from './icons/WineTypeIcon';
+import { Heart, SearchX } from 'lucide-react';
 import BottlePhoto from './BottlePhoto';
-import { getWineTypeEmoji, formatDate } from '../utils/wine';
+import ShareButton from './ShareButton';
+import { formatDate } from '../utils/wine';
 import { getImageUrl } from '../utils/image';
 import { useFavorites } from '../context/FavoritesContext';
 import { SupermarketIcon } from './icons/SupermarketIcons';
@@ -28,7 +31,7 @@ function WineListView({ wines, loading, onWineClick }) {
     return (
       <div className="flex justify-center items-center py-20">
         <div className="text-center space-y-6 max-w-md bg-th-surface rounded-2xl p-10 animate-scale-in border border-th-border">
-          <div className="text-7xl">🤷‍♂️</div>
+          <SearchX className="w-16 h-16 mx-auto text-th-text-dim" aria-hidden="true" />
           <h3 className="text-2xl font-bold text-th-text">Geen wijnen gevonden</h3>
           <p className="text-th-text-dim leading-relaxed">
             Er zijn geen wijnen gevonden met deze filters. Probeer een andere combinatie of kom later terug voor nieuwe aanbevelingen!
@@ -81,7 +84,7 @@ function ListRow({ wine, isFavorite, toggleFavorite, onWineClick }) {
             />
           ) : (
             <div className="w-full h-full flex items-center justify-center text-xl">
-              {getWineTypeEmoji(wine.wine_type)}
+              <WineTypeIcon type={wine.wine_type} className="w-6 h-6" />
             </div>
           )}
         </div>
@@ -101,7 +104,7 @@ function ListRow({ wine, isFavorite, toggleFavorite, onWineClick }) {
           <div className="flex items-center gap-2 mt-1">
             <SupermarketIcon name={wine.supermarket} />
             <span className="text-xs text-th-text-dim">{wine.supermarket}</span>
-            <span className="text-sm">{getWineTypeEmoji(wine.wine_type)}</span>
+            <WineTypeIcon type={wine.wine_type} className="w-4 h-4" />
           </div>
         </div>
 
@@ -113,19 +116,17 @@ function ListRow({ wine, isFavorite, toggleFavorite, onWineClick }) {
         {/* Favorite */}
         <button
           onClick={(e) => { e.stopPropagation(); toggleFavorite(wine.id); }}
-          className="p-1.5 rounded-full hover:bg-th-elevated transition-colors flex-shrink-0"
+          className="flex items-center justify-center w-11 h-11 rounded-full text-th-text-sub hover:text-th-accent hover:bg-th-elevated transition-colors flex-shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-th-accent"
+          aria-pressed={favorited}
           aria-label={favorited ? 'Verwijder uit favorieten' : 'Voeg toe aan favorieten'}
         >
           {favorited ? (
-            <svg className="w-4 h-4 text-red-400 fill-red-400" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-              <path d="M11.645 20.91l-.007-.003-.022-.012a15.247 15.247 0 01-.383-.218 25.18 25.18 0 01-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0112 5.052 5.5 5.5 0 0116.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 01-4.244 3.17 15.247 15.247 0 01-.383.219l-.022.012-.007.004-.003.001a.752.752 0 01-.704 0l-.003-.001z" />
-            </svg>
+            <Heart className="w-5 h-5 text-th-accent fill-current" aria-hidden="true" />
           ) : (
-            <svg className="w-4 h-4 text-th-text-dim" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-              <path strokeLinecap="round" strokeLinejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
-            </svg>
+            <Heart className="w-5 h-5 text-th-text-sub" aria-hidden="true" />
           )}
         </button>
+        <ShareButton wine={wine} />
       </div>
     </div>
   );

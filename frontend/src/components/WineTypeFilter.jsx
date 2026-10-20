@@ -1,10 +1,12 @@
+import WineTypeIcon from './icons/WineTypeIcon';
+
 function WineTypeFilter({ selectedType, onTypeChange }) {
   const wineTypes = [
-    { value: null, label: 'Alle', emoji: '🍷' },
-    { value: 'red', label: 'Rood', emoji: '🍷' },
-    { value: 'white', label: 'Wit', emoji: '🥂' },
-    { value: 'rose', label: 'Rosé', emoji: '🌸' },
-    { value: 'sparkling', label: 'Bubbels', emoji: '🍾' },
+    { value: null, label: 'Alle' },
+    { value: 'red', label: 'Rood' },
+    { value: 'white', label: 'Wit' },
+    { value: 'rose', label: 'Rosé' },
+    { value: 'sparkling', label: 'Bubbels' },
   ];
 
   return (
@@ -17,12 +19,12 @@ function WineTypeFilter({ selectedType, onTypeChange }) {
           <button
             key={type.value || 'all'}
             onClick={() => onTypeChange(type.value)}
-            className={`filter-button ${
+            className={`filter-button inline-flex items-center gap-2 ${
               selectedType === type.value ? 'filter-button-active' : 'filter-button-inactive'
             }`}
           >
             {type.value !== null && (
-              <span className="mr-2">{type.emoji}</span>
+              <WineTypeIcon type={type.value} colored={selectedType !== type.value} className="w-4 h-4" />
             )}
             {type.label}
           </button>

@@ -1,4 +1,5 @@
-import { useState, useEffect, useMemo } from 'react';
+import { ChevronDown, Funnel, Heart, X } from 'lucide-react';
+import { useState, useEffect, useMemo, useCallback } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import SupermarketSelector from '../components/SupermarketSelector';
 import WineTypeFilter from '../components/WineTypeFilter';
@@ -29,19 +30,13 @@ function Home() {
   const [sortBy, setSortBy] = useState(searchParams.get('sort') || 'date');
   const [filtersOpen, setFiltersOpen] = useState(false);
   const [showFavorites, setShowFavorites] = useState(false);
-  const [selectedWine, setSelectedWine] = useState(null);
+  // Keep the incoming ID while the catalogue loads, so shared links survive startup.
+  const [selectedWineId, setSelectedWineId] = useState(searchParams.get('wine'));
+  const selectedWine = wines.find(wine => wine.id === selectedWineId) || null;
+  const setSelectedWine = useCallback(wine => setSelectedWineId(wine?.id || null), []);
+  const closeWine = useCallback(() => setSelectedWineId(null), []);
   const [viewMode, setViewMode] = useState(() => localStorage.getItem('vinly-view-mode') || 'grid');
   const { favorites, count: favCount } = useFavorites();
-
-  const wineIdFromUrl = searchParams.get('wine');
-
-  // Auto-open modal if ?wine=<id> in URL
-  useEffect(() => {
-    if (wineIdFromUrl && wines.length > 0 && !selectedWine) {
-      const wine = wines.find(w => w.id === wineIdFromUrl);
-      if (wine) setSelectedWine(wine);
-    }
-  }, [wineIdFromUrl, wines]);
 
   useEffect(() => {
     loadWines();
@@ -73,9 +68,9 @@ function Home() {
     if (selectedType) next.type = selectedType;
     if (searchQuery) next.q = searchQuery;
     if (sortBy !== 'date') next.sort = sortBy;
-    if (selectedWine) next.wine = selectedWine.id;
+    if (selectedWineId) next.wine = selectedWineId;
     setSearchParams(next, { replace: true });
-  }, [selectedSupermarket, selectedType, searchQuery, sortBy, selectedWine, setSearchParams]);
+  }, [selectedSupermarket, selectedType, searchQuery, sortBy, selectedWineId, setSearchParams]);
 
   // Derive supermarkets from loaded wines (avoids double fetch)
   const supermarkets = useMemo(() => {
@@ -132,9 +127,7 @@ function Home() {
       aria-pressed={showFavorites}
       className={`flex items-center gap-2 rounded-lg text-sm font-medium border transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-th-accent ${compact ? 'px-3 py-1.5' : 'px-3 min-h-11'} ${showFavorites ? 'bg-burgundy-700/10 text-th-accent border-th-accent/30' : 'bg-th-elevated/60 text-th-text-sub border-th-border-sub hover:text-th-text'}`}
     >
-      <svg className="w-4 h-4" fill={showFavorites ? 'currentColor' : 'none'} viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5} aria-hidden="true">
-        <path strokeLinecap="round" strokeLinejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
-      </svg>
+      <Heart className="w-4 h-4" fill={showFavorites ? 'currentColor' : 'none'} aria-hidden="true" />
       {compact ? favCount : `Alleen favorieten (${favCount})`}
     </button>
   );
@@ -208,9 +201,7 @@ function Home() {
           className="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-th-surface border border-th-border text-sm font-medium text-th-text-sub hover:text-th-text transition-colors w-full justify-between"
         >
           <span className="flex items-center gap-2">
-            <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-              <path strokeLinecap="round" strokeLinejoin="round" d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z" />
-            </svg>
+            <Funnel className="w-4 h-4" aria-hidden="true" />
             Filters
             {activeFilterCount > 0 && (
               <span className="inline-flex items-center justify-center w-5 h-5 rounded-full bg-burgundy-700 text-white text-xs font-bold">
@@ -218,9 +209,7 @@ function Home() {
               </span>
             )}
           </span>
-          <svg className={`w-4 h-4 transition-transform ${filtersOpen ? 'rotate-180' : ''}`} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-            <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
-          </svg>
+          <ChevronDown className={`w-4 h-4 transition-transform ${filtersOpen ? 'rotate-180' : ''}`} aria-hidden="true" />
         </button>
 
         {/* Active filter chips (shown when collapsed) */}
@@ -229,25 +218,25 @@ function Home() {
             {selectedSupermarket && (
               <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-th-elevated text-xs font-medium text-th-text-sub">
                 {selectedSupermarket}
-                <button onClick={() => setSelectedSupermarket(null)} className="hover:text-th-text" aria-label={`Verwijder filter ${selectedSupermarket}`}>&times;</button>
+                <button onClick={() => setSelectedSupermarket(null)} className="hover:text-th-text" aria-label={`Verwijder filter ${selectedSupermarket}`}><X className="w-3 h-3" aria-hidden="true" /></button>
               </span>
             )}
             {selectedType && (
               <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-th-elevated text-xs font-medium text-th-text-sub">
                 {wineTypes[selectedType]?.label || selectedType}
-                <button onClick={() => setSelectedType(null)} className="hover:text-th-text" aria-label={`Verwijder filter ${selectedType}`}>&times;</button>
+                <button onClick={() => setSelectedType(null)} className="hover:text-th-text" aria-label={`Verwijder filter ${selectedType}`}><X className="w-3 h-3" aria-hidden="true" /></button>
               </span>
             )}
             {showFavorites && (
               <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-th-elevated text-xs font-medium text-th-text-sub">
                 Favorieten
-                <button onClick={() => setShowFavorites(false)} className="hover:text-th-text" aria-label="Verwijder filter favorieten">&times;</button>
+                <button onClick={() => setShowFavorites(false)} className="hover:text-th-text" aria-label="Verwijder filter favorieten"><X className="w-3 h-3" aria-hidden="true" /></button>
               </span>
             )}
             {searchQuery && (
               <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-th-elevated text-xs font-medium text-th-text-sub">
                 &ldquo;{searchQuery}&rdquo;
-                <button onClick={() => setSearchQuery('')} className="hover:text-th-text" aria-label="Verwijder zoekterm">&times;</button>
+                <button onClick={() => setSearchQuery('')} className="hover:text-th-text" aria-label="Verwijder zoekterm"><X className="w-3 h-3" aria-hidden="true" /></button>
               </span>
             )}
           </div>
@@ -324,7 +313,7 @@ function Home() {
       </ErrorBoundary>
 
       {selectedWine && (
-        <WineDetailModal wine={selectedWine} onClose={() => setSelectedWine(null)} />
+        <WineDetailModal wine={selectedWine} onClose={closeWine} />
       )}
     </div>
   );

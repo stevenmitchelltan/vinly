@@ -1,8 +1,8 @@
+import WineTypeIcon from './icons/WineTypeIcon';
 import { useState, useCallback, useEffect } from 'react';
 import useEmblaCarousel from 'embla-carousel-react';
 import { getImageUrl, isCloudinary, buildCloudinarySrcSet } from '../utils/image';
 import BottlePhoto from './BottlePhoto';
-import { getWineTypeEmoji } from '../utils/wine';
 
 function ImageCarousel({ images = [], wineName = '', wineType = '', bottleImage = '', bottlePresentation, bottleLayout = 'detail', overlay = false, hideIndicators = false, counterPill = false, renderFooter }) {
   const [emblaRef, emblaApi] = useEmblaCarousel({ loop: false, dragFree: false });
@@ -49,7 +49,7 @@ function ImageCarousel({ images = [], wineName = '', wineType = '', bottleImage 
       : 'bg-gradient-to-br from-stone-100 to-stone-50 rounded-xl flex items-center justify-center text-6xl';
     return (
       <div className={fallbackClass} style={overlay ? undefined : { aspectRatio: '3/4' }}>
-        {getWineTypeEmoji(wineType)}
+        <WineTypeIcon type={wineType} className="w-16 h-16 opacity-40" />
       </div>
     );
   }
@@ -75,7 +75,7 @@ function ImageCarousel({ images = [], wineName = '', wineType = '', bottleImage 
               return (
                 <div key={idx} className={`flex-[0_0_100%] min-w-0 h-full flex items-center justify-center ${img === bottleImage ? 'bg-th-photo isolate' : ''}`}>
                   {errorIndices.has(idx) ? (
-                    <span className="text-6xl">{getWineTypeEmoji(wineType)}</span>
+                    <WineTypeIcon type={wineType} className="w-16 h-16 opacity-40" />
                   ) : img === bottleImage ? (
                     <BottlePhoto
                       src={img}
@@ -148,7 +148,7 @@ function ImageCarousel({ images = [], wineName = '', wineType = '', bottleImage 
 
       {renderFooter && renderFooter(hasMultiple && !hideIndicators ? (
         <div
-          className="absolute left-1/2 -translate-x-1/2 flex w-max max-w-[calc(100%-5rem)]"
+          className="absolute left-1/2 -translate-x-1/2 flex w-max max-w-[calc(100%-6rem)]"
           role="group"
           aria-label="Afbeelding navigatie"
         >
