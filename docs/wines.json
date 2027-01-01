@@ -8,14 +8,26 @@
     "rating": "Echt niet verkeerd",
     "description": "Tropisch en meloenachtig met wat hout op de achtergrond; heeft fruit, dikte en frisheid. Een van Pepijns twee keuzes voor een volle witte kerstwijn.",
     "image_urls": [
-      "images/tiktok/7720613862105484577-1-fles.jpg",
+      "images/bottles/b23815d677bc48d28b1fec24.png",
       "images/tiktok/7720613862105484577-1.jpg"
     ],
     "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7720613862105484577",
     "influencer_source": "pepijn.wijn_tiktok",
     "date_found": "2026-12-18T12:05:07+00:00",
     "source_type": "tiktok",
-    "added_at": "2027-01-01T23:22:14.968640+00:00"
+    "added_at": "2027-01-01T23:22:14.968640+00:00",
+    "bottle_image_url": "images/bottles/b23815d677bc48d28b1fec24.png",
+    "bottle_image_source": "https://www.degrotehamersma.nl/wijn/wit/258687/tiempo-tierra-chardonnay-single-vineyard-barrel-aged-gran-momento/",
+    "bottle_image_presentation": {
+      "width": 262,
+      "height": 1000,
+      "bounds": [
+        0,
+        0,
+        262,
+        1000
+      ]
+    }
   },
   {
     "id": "b31a2a82deb643ad82640369",
@@ -26,14 +38,26 @@
     "rating": "De beste Barolo",
     "description": "Winnaar van Pepijns Barolo-test bij vijf supermarkten: de meeste geur, meer op het fruit en de zachtste van het rijtje.",
     "image_urls": [
-      "images/tiktok/7714658728200506657-5-fles.jpg",
+      "images/bottles/b31a2a82deb643ad82640369.png",
       "images/tiktok/7714658728200506657-5.jpg"
     ],
     "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7714658728200506657",
     "influencer_source": "pepijn.wijn_tiktok",
     "date_found": "2026-12-02T10:56:06+00:00",
     "source_type": "tiktok",
-    "added_at": "2027-01-01T23:22:14.968640+00:00"
+    "added_at": "2027-01-01T23:22:14.968640+00:00",
+    "bottle_image_url": "images/bottles/b31a2a82deb643ad82640369.png",
+    "bottle_image_source": "https://www.plus.nl/product/podere-di-san-bruno-barolo-docg-fles-750-ml-144521",
+    "bottle_image_presentation": {
+      "width": 2365,
+      "height": 2365,
+      "bounds": [
+        885,
+        59,
+        595,
+        2246
+      ]
+    }
   },
   {
     "id": "4021de5344d54f3da6067cad",
@@ -44,14 +68,26 @@
     "rating": "Qua kwaliteit bij de beste twee",
     "description": "Meer ontwikkeld dan fruitig, met houttonen naast het fruit. Kwam in de Barolo-test samen met de winnaar van Plus als beste uit de bus.",
     "image_urls": [
-      "images/tiktok/7714658728200506657-2-fles.jpg",
+      "images/bottles/4021de5344d54f3da6067cad.png",
       "images/tiktok/7714658728200506657-2.jpg"
     ],
     "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7714658728200506657",
     "influencer_source": "pepijn.wijn_tiktok",
     "date_found": "2026-12-02T10:56:06+00:00",
     "source_type": "tiktok",
-    "added_at": "2027-01-01T23:22:14.968640+00:00"
+    "added_at": "2027-01-01T23:22:14.968640+00:00",
+    "bottle_image_url": "images/bottles/4021de5344d54f3da6067cad.png",
+    "bottle_image_source": "https://www.degrotehamersma.nl/wijn/rood/247402/lidl-barolo/",
+    "bottle_image_presentation": {
+      "width": 241,
+      "height": 1000,
+      "bounds": [
+        0,
+        0,
+        241,
+        1000
+      ]
+    }
   },
   {
     "id": "a213ce3c3ab04a41b9cf4d3b",

@@ -1,0 +1,63 @@
+{
+  "checked_at": "2027-01-01",
+  "wine_count": 65,
+  "product_photos": [
+    {
+      "wine_id": "b23815d677bc48d28b1fec24",
+      "wine_name": "Tiempo & Tierra Gran Momento Barrel Aged Chardonnay 2025",
+      "source_page": "https://www.degrotehamersma.nl/wijn/wit/258687/tiempo-tierra-chardonnay-single-vineyard-barrel-aged-gran-momento/",
+      "source_image": "https://www.degrotehamersma.nl/wp-content/uploads/2025/06/Tiempo-Tierra-Chardonnay-Single-Vineyard-Barrel-Aged-Gran-Momento-2026.png",
+      "asset": "images/bottles/b23815d677bc48d28b1fec24.png",
+      "sha256": "187dcbf6d753f0a3b6bc04b327b3e45b66f7eaf3178457ae5e503c2b917cdbb5",
+      "dimensions": [
+        262,
+        1000
+      ],
+      "display_bounds": [
+        0,
+        0,
+        262,
+        1000
+      ],
+      "notes": "Wine and cuvée checked against the label in the source video. Packshot may show another vintage; photograph is preserved unchanged."
+    },
+    {
+      "wine_id": "b31a2a82deb643ad82640369",
+      "wine_name": "Podere di San Bruno Barolo",
+      "source_page": "https://www.plus.nl/product/podere-di-san-bruno-barolo-docg-fles-750-ml-144521",
+      "source_image": "https://images.ctfassets.net/s0lodsnpsezb/144521_M/98d730b8678e1cee57e1f8dec986c1d8/144521.png",
+      "asset": "images/bottles/b31a2a82deb643ad82640369.png",
+      "sha256": "1ee56c9fd104d41308b357b895a291f4fc0aa1b3cdcba85c9a514cc1dd2e4bc3",
+      "dimensions": [
+        2365,
+        2365
+      ],
+      "display_bounds": [
+        885,
+        59,
+        595,
+        2246
+      ],
+      "notes": "Wine and cuvée checked against the label in the source video. Packshot may show another vintage; photograph is preserved unchanged."
+    },
+    {
+      "wine_id": "4021de5344d54f3da6067cad",
+      "wine_name": "Barolo Riserva",
+      "source_page": "https://www.degrotehamersma.nl/wijn/rood/247402/lidl-barolo/",
+      "source_image": "https://www.degrotehamersma.nl/wp-content/uploads/2024/08/a57645_57645_H0V0-JG2016-V01_SM00_PS_GL_F.png",
+      "asset": "images/bottles/4021de5344d54f3da6067cad.png",
+      "sha256": "a93dc65ca797ca5743132861207ba21a9580615ccd646ba6b73044a57ce4c30a",
+      "dimensions": [
+        241,
+        1000
+      ],
+      "display_bounds": [
+        0,
+        0,
+        241,
+        1000
+      ],
+      "notes": "Wine and cuvée checked against the label in the source video. Packshot may show another vintage; photograph is preserved unchanged."
+    }
+  ]
+}

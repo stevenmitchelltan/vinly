@@ -4,8 +4,8 @@
   "newer_posts_discovered": 26,
   "candidate_videos_reviewed": 25,
   "wines_added": 4,
-  "verification": "Public TikTok videos reviewed using TikTok subtitles or a local Whisper large-v3-turbo transcript, plus visible labels and store logos. Retailer references come from search listings (pages not opened) and only resolve product spelling. Prices omitted. No retailer was inferred.",
-  "image_storage": "Video frames stored with the site; no retailer packshots were available for these wines.",
+  "verification": "Public TikTok videos reviewed using TikTok subtitles or a local Whisper large-v3-turbo transcript, plus visible labels and store logos. Jumbo, Plus and De Grote Hamersma product pages were opened to confirm names and labels; the other retailer references come from search listings. Prices omitted. No retailer was inferred.",
+  "image_storage": "Video frames stored with the site. Clean bottle photos are logged in bottle-photos-2027-01-01.json; none was found for Suelo Argentino Malbec, which uses a video frame.",
   "added": [
     {
       "name": "Tiempo & Tierra Gran Momento Barrel Aged Chardonnay 2025",
@@ -25,7 +25,7 @@
       "name": "Barolo Riserva",
       "id": "4021de5344d54f3da6067cad",
       "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7714658728200506657",
-      "identity_reference": "https://www.folderz.nl/winkels/lidl/aanbiedingen/barolo-riserva-aanbieding-55663256/",
+      "identity_reference": "https://www.degrotehamersma.nl/wijn/rood/247402/lidl-barolo/",
       "image_frame_seconds": 2
     },
     {
