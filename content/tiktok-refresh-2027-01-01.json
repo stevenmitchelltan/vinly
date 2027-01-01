@@ -1,0 +1,197 @@
+{
+  "reviewed_at": "2027-01-01T23:22:14.968640+00:00",
+  "profile": "https://www.tiktok.com/@pepijn.wijn",
+  "newer_posts_discovered": 26,
+  "candidate_videos_reviewed": 25,
+  "wines_added": 4,
+  "verification": "Public TikTok videos reviewed using TikTok subtitles or a local Whisper large-v3-turbo transcript, plus visible labels and store logos. Retailer references come from search listings (pages not opened) and only resolve product spelling. Prices omitted. No retailer was inferred.",
+  "image_storage": "Video frames stored with the site; no retailer packshots were available for these wines.",
+  "added": [
+    {
+      "name": "Tiempo & Tierra Gran Momento Barrel Aged Chardonnay 2025",
+      "id": "b23815d677bc48d28b1fec24",
+      "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7720613862105484577",
+      "identity_reference": "https://www.jumbo.com/producten/tiempo-tierra-gran-momento-barrel-aged-chardonnay-750ml-686314FLS",
+      "image_frame_seconds": 16.5
+    },
+    {
+      "name": "Podere di San Bruno Barolo",
+      "id": "b31a2a82deb643ad82640369",
+      "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7714658728200506657",
+      "identity_reference": "https://www.plus.nl/product/podere-di-san-bruno-barolo-docg-fles-750-ml-144521",
+      "image_frame_seconds": 2
+    },
+    {
+      "name": "Barolo Riserva",
+      "id": "4021de5344d54f3da6067cad",
+      "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7714658728200506657",
+      "identity_reference": "https://www.folderz.nl/winkels/lidl/aanbiedingen/barolo-riserva-aanbieding-55663256/",
+      "image_frame_seconds": 2
+    },
+    {
+      "name": "Suelo Argentino Malbec 2025",
+      "id": "a213ce3c3ab04a41b9cf4d3b",
+      "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7699140421041016096",
+      "identity_reference": "https://www.lidl.co.uk/p/suelo-argentino-malbec-wine/p10044387",
+      "image_frame_seconds": 27.2
+    }
+  ],
+  "review": [
+    {
+      "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7722513943125593383",
+      "post_date": "2026-12-23T14:58:21+00:00",
+      "status": "excluded",
+      "reason": "Outside the catalogue scope: no qualifying supermarket wine recommendation."
+    },
+    {
+      "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7721765130413002023",
+      "post_date": "2026-12-21T14:32:34+00:00",
+      "status": "excluded",
+      "reason": "Outside the catalogue scope: no qualifying supermarket wine recommendation."
+    },
+    {
+      "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7720647887503232289",
+      "post_date": "2026-12-18T14:17:07+00:00",
+      "status": "excluded",
+      "reason": "Outside the catalogue scope: no qualifying supermarket wine recommendation."
+    },
+    {
+      "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7720613862105484577",
+      "post_date": "2026-12-18T12:05:07+00:00",
+      "status": "added",
+      "reason": "Wine identity, positive verdict and retailer verified against transcript, on-screen store logo and visible bottle label. The ALDI winner, Adega de Pegões, is already listed."
+    },
+    {
+      "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7720183670224555303",
+      "post_date": "2026-12-17T08:15:38+00:00",
+      "status": "excluded",
+      "reason": "Grower Champagne producers recommended without a named supported retailer."
+    },
+    {
+      "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7719865020779105569",
+      "post_date": "2026-12-16T11:39:11+00:00",
+      "status": "excluded",
+      "reason": "Outside the catalogue scope: no qualifying supermarket wine recommendation."
+    },
+    {
+      "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7719580836122676519",
+      "post_date": "2026-12-15T17:16:25+00:00",
+      "status": "excluded",
+      "reason": "Outside the catalogue scope: no qualifying supermarket wine recommendation."
+    },
+    {
+      "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7714658728200506657",
+      "post_date": "2026-12-02T10:56:06+00:00",
+      "status": "added",
+      "reason": "Wine identity, positive verdict and retailer verified against transcript, on-screen store logo and visible bottle label. The runner-up (Lidl) is identified by gesture and matching tasting notes."
+    },
+    {
+      "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7713550000185150753",
+      "post_date": "2026-11-29T11:13:36+00:00",
+      "status": "excluded",
+      "reason": "Outside the catalogue scope: no qualifying supermarket wine recommendation."
+    },
+    {
+      "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7711644804676963623",
+      "post_date": "2026-11-24T08:00:41+00:00",
+      "status": "excluded",
+      "reason": "Outside the catalogue scope: no qualifying supermarket wine recommendation."
+    },
+    {
+      "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7711299920749153569",
+      "post_date": "2026-11-23T09:42:11+00:00",
+      "status": "not_reviewed",
+      "reason": "No downloadable video; caption is about wine in GTA VI."
+    },
+    {
+      "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7709157143856827680",
+      "post_date": "2026-11-17T15:07:06+00:00",
+      "status": "excluded",
+      "reason": "Alcohol-free drink (Jörg Geiger no. 37) that he says is not a wine; no supermarket named."
+    },
+    {
+      "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7706555230275652896",
+      "post_date": "2026-11-10T14:50:21+00:00",
+      "status": "excluded",
+      "reason": "Matua Pinot Noir was explicitly rejected and no supermarket was named."
+    },
+    {
+      "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7704274139053428000",
+      "post_date": "2026-11-04T11:18:34+00:00",
+      "status": "excluded",
+      "reason": "Outside the catalogue scope: no qualifying supermarket wine recommendation."
+    },
+    {
+      "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7703944513630358816",
+      "post_date": "2026-11-03T13:59:26+00:00",
+      "status": "excluded",
+      "reason": "Outside the catalogue scope: no qualifying supermarket wine recommendation."
+    },
+    {
+      "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7703940383281040673",
+      "post_date": "2026-11-03T13:43:23+00:00",
+      "status": "excluded",
+      "reason": "Outside the catalogue scope: no qualifying supermarket wine recommendation."
+    },
+    {
+      "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7703114661603904800",
+      "post_date": "2026-11-01T08:19:09+00:00",
+      "status": "excluded",
+      "reason": "Outside the catalogue scope: no qualifying supermarket wine recommendation."
+    },
+    {
+      "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7702738315686071584",
+      "post_date": "2026-10-31T07:58:52+00:00",
+      "status": "excluded",
+      "reason": "Outside the catalogue scope: no qualifying supermarket wine recommendation."
+    },
+    {
+      "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7700210011229768993",
+      "post_date": "2026-10-24T12:27:36+00:00",
+      "status": "excluded",
+      "reason": "Outside the catalogue scope: no qualifying supermarket wine recommendation."
+    },
+    {
+      "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7699140421041016096",
+      "post_date": "2026-10-21T15:17:03+00:00",
+      "status": "added",
+      "reason": "Wine identity, positive verdict and retailer verified against transcript, on-screen store logo and visible bottle label."
+    },
+    {
+      "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7699096474126159137",
+      "post_date": "2026-10-21T12:26:32+00:00",
+      "status": "excluded",
+      "reason": "Outside the catalogue scope: no qualifying supermarket wine recommendation."
+    },
+    {
+      "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7698672742438030625",
+      "post_date": "2026-10-20T09:02:17+00:00",
+      "status": "excluded",
+      "reason": "Outside the catalogue scope: no qualifying supermarket wine recommendation."
+    },
+    {
+      "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7698027543332457761",
+      "post_date": "2026-10-18T15:18:32+00:00",
+      "status": "excluded",
+      "reason": "Outside the catalogue scope: no qualifying supermarket wine recommendation."
+    },
+    {
+      "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7696893638189600033",
+      "post_date": "2026-10-15T13:58:23+00:00",
+      "status": "excluded",
+      "reason": "Outside the catalogue scope: no qualifying supermarket wine recommendation."
+    },
+    {
+      "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7696569738234760480",
+      "post_date": "2026-10-14T17:01:29+00:00",
+      "status": "excluded",
+      "reason": "Outside the catalogue scope: no qualifying supermarket wine recommendation."
+    },
+    {
+      "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7694690436878847264",
+      "post_date": "2026-10-09T15:28:53+00:00",
+      "status": "excluded",
+      "reason": "Outside the catalogue scope: no qualifying supermarket wine recommendation."
+    }
+  ]
+}

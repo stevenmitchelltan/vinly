@@ -1,5 +1,77 @@
 [
   {
+    "id": "b23815d677bc48d28b1fec24",
+    "name": "Tiempo & Tierra Gran Momento Barrel Aged Chardonnay 2025",
+    "supermarket": "Jumbo",
+    "wine_type": "white",
+    "price": null,
+    "rating": "Echt niet verkeerd",
+    "description": "Tropisch en meloenachtig met wat hout op de achtergrond; heeft fruit, dikte en frisheid. Een van Pepijns twee keuzes voor een volle witte kerstwijn.",
+    "image_urls": [
+      "images/tiktok/7720613862105484577-1-fles.jpg",
+      "images/tiktok/7720613862105484577-1.jpg"
+    ],
+    "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7720613862105484577",
+    "influencer_source": "pepijn.wijn_tiktok",
+    "date_found": "2026-12-18T12:05:07+00:00",
+    "source_type": "tiktok",
+    "added_at": "2027-01-01T23:22:14.968640+00:00"
+  },
+  {
+    "id": "b31a2a82deb643ad82640369",
+    "name": "Podere di San Bruno Barolo",
+    "supermarket": "Plus",
+    "wine_type": "red",
+    "price": null,
+    "rating": "De beste Barolo",
+    "description": "Winnaar van Pepijns Barolo-test bij vijf supermarkten: de meeste geur, meer op het fruit en de zachtste van het rijtje.",
+    "image_urls": [
+      "images/tiktok/7714658728200506657-5-fles.jpg",
+      "images/tiktok/7714658728200506657-5.jpg"
+    ],
+    "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7714658728200506657",
+    "influencer_source": "pepijn.wijn_tiktok",
+    "date_found": "2026-12-02T10:56:06+00:00",
+    "source_type": "tiktok",
+    "added_at": "2027-01-01T23:22:14.968640+00:00"
+  },
+  {
+    "id": "4021de5344d54f3da6067cad",
+    "name": "Barolo Riserva",
+    "supermarket": "LIDL",
+    "wine_type": "red",
+    "price": null,
+    "rating": "Qua kwaliteit bij de beste twee",
+    "description": "Meer ontwikkeld dan fruitig, met houttonen naast het fruit. Kwam in de Barolo-test samen met de winnaar van Plus als beste uit de bus.",
+    "image_urls": [
+      "images/tiktok/7714658728200506657-2-fles.jpg",
+      "images/tiktok/7714658728200506657-2.jpg"
+    ],
+    "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7714658728200506657",
+    "influencer_source": "pepijn.wijn_tiktok",
+    "date_found": "2026-12-02T10:56:06+00:00",
+    "source_type": "tiktok",
+    "added_at": "2027-01-01T23:22:14.968640+00:00"
+  },
+  {
+    "id": "a213ce3c3ab04a41b9cf4d3b",
+    "name": "Suelo Argentino Malbec 2025",
+    "supermarket": "LIDL",
+    "wine_type": "red",
+    "price": null,
+    "rating": "Oerdegelijk voor de prijs",
+    "description": "Lekker gekruid, met fruit en een beetje rokerigheid; smaak en structuur kloppen. Pepijns keuze voor een volle rode wijn van de Lidl.",
+    "image_urls": [
+      "images/tiktok/7699140421041016096-2-fles.jpg",
+      "images/tiktok/7699140421041016096-2.jpg"
+    ],
+    "post_url": "https://www.tiktok.com/@pepijn.wijn/video/7699140421041016096",
+    "influencer_source": "pepijn.wijn_tiktok",
+    "date_found": "2026-10-21T15:17:03+00:00",
+    "source_type": "tiktok",
+    "added_at": "2027-01-01T23:22:14.968640+00:00"
+  },
+  {
     "id": "60d16c47facd45b9933d78ab",
     "name": "Château Tapie Languedoc Rouge",
     "supermarket": "Albert Heijn",
