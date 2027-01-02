@@ -53,6 +53,8 @@ Skip wines already in `docs/wines.json`, also under a slightly different name or
 
 Look for a clean full-bottle photo, in this order: De Grote Hamersma (`www.degrotehamersma.nl`), `www.jumbo.com`, `www.plus.nl` (needs a browser; photos on `images.ctfassets.net`). Save it in `temp/`. Open it and compare it with the label in the video: same producer and cuvée, on a white or transparent background. Another year is fine.
 
+Jumbo does not answer `curl`, but it does load in the preinstalled headless Chromium, slowly: allow 45 seconds per page or image. Search at `https://www.jumbo.com/producten/?searchType=keyword&searchTerms=...`, take the product's `https://www.jumbo.com/dam-images/fit-in/360x360/Products/...` address, and open it with `720x720` for a sharper photo. It arrives as AVIF, so convert it to PNG with Pillow and keep the transparency. Jumbo often has several wines of one brand, so compare the full name on the label. If Jumbo refuses the browser too, use a video frame.
+
 If there is none, give a `crop` of the video frame instead (`[x, y, width, height]` in full-size pixels, about 4:5, bottle centred). Do not hold up the run for a photo, and do not try to get around a site that refuses automated access.
 
 ## 6. Publish
