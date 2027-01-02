@@ -54,6 +54,10 @@ npm run dev
 
 Open the admin panel at `localhost:5173/admin`, paste a TikTok URL, and the pipeline runs automatically.
 
+### Weekly refresh
+
+A scheduled Claude task runs every Friday morning. It reviews new TikTok posts, adds recommended wines to `docs/wines.json` and publishes them. It uses local Whisper and needs no API key. The steps are in [`scripts/weekly-refresh/RUNBOOK.md`](scripts/weekly-refresh/RUNBOOK.md).
+
 ## Deploying
 
 ```powershell
